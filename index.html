@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Untuk bocil</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{
+background:linear-gradient(135deg,#ffb6d9,#ffcce6,#ffd6f0);
+overflow:hidden;
+text-align:center;
+color:#fff;
+}
+.page{
+display:none;
+height:100vh;
+padding:18px;
+overflow-y:auto;
+animation:fade .8s;
+}
+.page.active{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+img{
+width:240px;
+height:320px;
+object-fit:cover;
+border-radius:22px;
+margin-bottom:16px;
+border:4px solid rgba(255,255,255,.5);
+box-shadow:0 0 25px rgba(255,255,255,.45);
+animation:float 3s ease-in-out infinite;
+}
+h1,h2{
+margin-bottom:12px;
+font-size:28px;
+background:linear-gradient(90deg,#ff2d75,#ffffff,#ff8cc8,#ff2d75);
+background-size:300%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:shine 4s linear infinite;
+}
+p{
+max-width:390px;
+font-size:17px;
+line-height:1.8;
+padding:16px;
+border-radius:20px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(8px);
+text-align:left;
+box-shadow:0 0 15px rgba(255,255,255,.18);
+}
+button{
+margin-top:18px;
+padding:12px 26px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,#ff4fa3,#ff78bc);
+color:white;
+font-size:17px;
+font-weight:bold;
+box-shadow:0 0 18px rgba(255,105,180,.8);
+animation:pulse 2s infinite;
+}
+.envelope{
+width:260px;
+height:180px;
+background:#ff69b4;
+position:relative;
+border-radius:12px;
+cursor:pointer;
+margin-bottom:20px;
+animation:wiggle 2s infinite;
+}
+.envelope:before{
+content:'';
+position:absolute;
+top:0;left:0;
+border-left:130px solid transparent;
+border-right:130px solid transparent;
+border-top:90px solid #ff8fc8;
+}
+.heart,.star{
+position:fixed;
+top:-20px;
+pointer-events:none;
+opacity:.85;
+animation:fall linear infinite;
+}
+.heart{color:#ff4fa3;}
+.star{color:#fff;}
+
+@keyframes fade{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes shine{0%{background-position:0%}100%{background-position:300%}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(2deg)}75%{transform:rotate(-2deg)}}
+</style>
+</head>
+<body>
+
+<div class="page active">
+<div class="envelope" onclick="nextPage()"></div>
+<h1>Buka Surat Cinta 💌</h1>
+<p style="text-align:center">Klik amplop lucu ini ya bocil manis 💖</p>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/jkPK9cgM/IMG-20260405-WA0044.jpg">
+<h2>Hai bocilnyaa dimass 💖</h2>
+<p>
+Hai sayangkuuu... kalau dunia punya daftar hal paling indah, nama kamu pasti masuk urutan pertama.  
+Aku bikin ini khusus buat kamu, bukan karena aku jago coding, tapi karena aku terlalu sayang dan pengen bikin kamu senyum.  
+Sejak kenal kamu, hari-hari aku jadi lebih seru. Bahkan hal biasa aja terasa spesial kalau ada kamu.  
+Dan jujur ya... kamu itu kayak charger, selalu ngisi energi aku 😭💕
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/p52KGXn/IMG-20260405-WA0043.jpg">
+<h2>Bocil Gemes 🌸</h2>
+<p>
+Aku masih bingung, kamu ini manusia biasa atau paket lengkap?  
+Cantik iya, lucu iya, gemesin iya, bikin kangen juga iya.  
+Kayaknya Tuhan lagi niat banget waktu ciptain kamu 😭✨  
+Kalau ada lomba jadi orang manis, kamu juaranya dari bayi deh.
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/DDb0PbZF/IMG-20260405-WA0015.jpg">
+<h2>Kangen 😢</h2>
+<p>
+Aku tuh sering kangen sama kamu tanpa aba-aba.  
+Lagi makan inget kamu, lagi rebahan inget kamu, lagi diem juga ujung-ujungnya inget kamu.  
+Kayaknya kepala aku udah kamu kontrak full time 😭  
+Kalau rindu bisa dicetak, mungkin kamar aku udah penuh tulisan nama kamu.
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/4ZwnFkQ1/IMG-20260405-WA0012.jpg">
+<h2>Senyum Kamu 💕</h2>
+<p>
+Senyum kamu itu bahaya tau.  
+Sekali lihat bikin hati aku salto.  
+Dua kali lihat bikin aku lupa cara napas.  
+Tiga kali lihat bikin aku yakin kalau aku suka banget sama kamu.  
+Makanya jangan senyum sembarangan... aku bisa tambah sayang 😭💖
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/SXh8zQjL/IMG-20260405-WA0041.jpg">
+<h2>Jaga Diri 💌</h2>
+<p>
+Di pondok kamu harus jaga diri ya sayang.  
+Makan yang teratur, istirahat yang cukup, jangan kebanyakan begadang.  
+Kalau sedih inget ada aku, kalau capek semangat ya, kalau kangen... sini aku kangenin balik 😌💕
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/MxVwjFFt/IMG-20260405-WA0014.jpg">
+<h2>Doa Aku 🤍</h2>
+<p>
+Aku selalu doa yang terbaik buat kamu.  
+Semoga semua langkah kamu dimudahkan, semua cita-cita kamu tercapai, dan semua hari kamu dipenuhi bahagia.  
+Kalau boleh nambah satu doa lagi... semoga kamu gak bosan sama aku ya 😭💖
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/pBFympTZ/IMG-20260405-WA0010.jpg">
+<h2>Bangga 🌟</h2>
+<p>
+Aku bangga sama kamu.  
+Bangga karena kamu kuat, sabar, dan selalu berusaha jadi versi terbaik diri kamu sendiri.  
+Dan aku makin bangga karena dari banyaknya orang di dunia... kamu masih sempat kenal aku 😌✨
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/fGrtsQHJ/IMG-20260405-WA0008.jpg">
+<h2>Nanti Pulang 😊</h2>
+<p>
+Kalau kamu pulang nanti, aku harap senyum kamu masih sama manisnya.  
+Aku pengen denger cerita kamu lagi, ketawa bareng lagi, dan lihat bocil favorit aku random lagi.  
+Kalau bisa sih sekalian bawa oleh-oleh... tapi kamu pulang aja udah hadiah paling manis 😭💕
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/d4J0vTgq/IMG-20260405-WA0045.jpg">
+<h2>Favorit ❤️</h2>
+<p>
+Semakin lama kenal kamu, semakin susah buat biasa aja.  
+Kamu itu kayak lagu favorit, makin didenger makin suka.  
+Kayak makanan enak, bikin nagih.  
+Kayak notifikasi yang selalu ditunggu.  
+Pokoknya... kamu favorit banget deh 💖
+</p>
+<button onclick="nextPage()">Lanjut</button>
+</div>
+
+<div class="page">
+<img src="https://i.ibb.co.com/JWr9XwDd/IMG-20260405-WA0031.jpg">
+<h2>Terakhir 💌</h2>
+<p>
+Fitri sayang... makasih ya udah hadir di hidup aku.  
+Mungkin aku gak selalu sempurna, gak selalu bisa bikin kamu senang, tapi satu hal yang pasti: rasa sayang aku tulus buat kamu.  
+Kalau suatu hari kamu lagi sedih, inget ya... ada aku yang selalu pengen lihat kamu bahagia.  
+Dan terakhir... kalau aku jadi PR, kamu bakal kerjain aku duluan kan? 😌💕
+</p>
+<button onclick="alert('akuuu sayanggg kamuu bocill tetap jadi milik dimass sayangg 💖')">I Love You</button>
+</div>
+
+<script>
+let current=0;
+const pages=document.querySelectorAll('.page');
+function nextPage(){
+pages[current].classList.remove('active');
+current++;
+if(current<pages.length) pages[current].classList.add('active');
+}
+for(let i=0;i<35;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='💗';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(10+Math.random()*20)+'px';
+h.style.animationDuration=(4+Math.random()*6)+'s';
+document.body.appendChild(h);
+}
+for(let i=0;i<20;i++){
+let s=document.createElement('div');
+s.className='star';
+s.innerHTML='✨';
+s.style.left=Math.random()*100+'vw';
+s.style.fontSize=(10+Math.random()*18)+'px';
+s.style.animationDuration=(5+Math.random()*7)+'s';
+document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
